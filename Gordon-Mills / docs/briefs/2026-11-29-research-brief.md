@@ -1,3 +1,3 @@
 Individual Research Paper — a global or local challenge, analyzed
 
-RIPPLE
+RIPPLE -  Border Payment Solution (Draft shifting strategies)
