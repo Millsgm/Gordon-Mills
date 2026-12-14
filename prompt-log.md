@@ -30,3 +30,4 @@ started: 2026-11-09
   by checking the court order and the SEC release.
 - 2026-12-11 — the 7.2% fee was labeled as World Bank data; the World Bank
   reports a national corridor, not Hawaiʻi. Relabeled as my estimate.
+- 2026-12-13 - asked Claude to restore the template header and source lines; Claude added them
