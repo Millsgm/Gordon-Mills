@@ -114,5 +114,5 @@ Report optimal mix, planted/unused beds; crop and farm revenue, fertilizer, labo
 
 ## Audit findings
 Solvers for 0/0/0 and for 20/0/0 both reached the same profit mix; therefore, no path dependencies were noted or seen. This was verified against the figures that were published in the case $42,762 profit and the 10/20/30 mix.
-I was able to obtain Farm Profit lab's marginal cost indirectly by subtracting the price of the next tomato bed ($8,800) minus the additional 5th tomato bed's profit ($1,139). The lab provided $7661 and the workbook provided 7660.86, therefore they agree within the $1 tolerance.
+I was able to obtain Farm Profit lab's marginal cost indirectly by price of the next tomato bed ($8,800) minus the additional 5th tomato bed's profit ($1,139). The lab provided $7661 and the workbook provided 7660.86, therefore they agree within the $1 tolerance.
 The intentional validation break test was successful by breaking both the carrot and tomato bed counts on purpose.
