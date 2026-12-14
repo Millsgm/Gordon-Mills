@@ -3,8 +3,8 @@ type: spec
 capability: marginal-analysis
 engagement: perfect-competition
 date: 2026-12-13
-status: draft
-built_with: ""
+status: Built
+built_with: "Claude"
 ---
 # Marginal Analysis - Model Specification
 
