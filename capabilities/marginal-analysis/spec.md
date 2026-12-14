@@ -1,4 +1,4 @@
-<img width="462" height="642" alt="image" src="https://github.com/user-attachments/assets/0be54a95-dbfc-46a2-9bd2-f8ac1f303de4" />---
+---
 type: spec
 capability: marginal-analysis
 engagement: perfect-competition
