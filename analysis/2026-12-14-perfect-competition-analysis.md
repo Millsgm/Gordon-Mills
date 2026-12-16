@@ -65,10 +65,10 @@ Looking at the three MC charts and the correlated diminishing-return rates of 10
 The hourly cost of additional labor dips at bed 6 because the farmer has exhausted his hours and must use temporary workers at a lower hourly cost. The hourly cost of additional labor dips at bed 6 for tomatoes, since the other crops transition at different quantities.
 
 Tomato Marginal Cost Against Price
-<img width="441" height="243" alt="image" src="https://github.com/user-attachments/assets/a4390538-303b-4701-9c39-4b35963351c3" />
+analysis/figures/Tomato Marginal Cost Against Price.png
 
 Carrot Marginal Cost Against Price
-<img width="441" height="243" alt="image" src="https://github.com/user-attachments/assets/343a6aac-47de-42a7-b4f7-72dd286a00b0" />
+analysis/figures/Carrot Marginal Cost Against Price.png
 
 ## 4. Standalone Crop Profitability
 ### Profitability Analysis
