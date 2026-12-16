@@ -8,30 +8,29 @@ started: 2026-11-09
 
 | Date | Tool | What I asked | What I got | What I did with it |
 |---|---|---|---|---|
-| 2026-11-09 | Claude (web) | How many beds of each crop to plant for best return (gave it the case data) | Brute-force solve of the full model: 10 tomato / 19 carrot / 28 mesclun, 3 workers | |
-| 2026-11-29 | Claude (web) | Why my brief wouldn't commit; help with the brief | Formatting fixes; drafted the wording of the Hypothesis and "How I would know I was wrong" sections (the 15+ figure was its example), which I used. Core hypothesis was mine, from my 2026-11-01 brief | |
-| 2026-11-29 | Claude (web) | Stage 1 critique prompt with my brief | Implicit assumptions, unsupported claims, three client questions; hypothesis only partly falsifiable (13–14 dead zone, no carrot/mesclun prediction) | |
-| 2026-11-29 | Hypothese feedback |Tomato-and Mesclun heavy mix; the labor penalty does not close the revenue gap | Input changes that made the hypothesis more fluid
+| 2026-11-09 | Claude | I gave Claude the case data and asked how many beds of each crop to plant. | It tested every combination and returned 10 tomato / 19 carrot / 28 mesclun with 3 temp workers, about $16,586 profit, using whole-worker costing. | My tomato-heavy hypothesis was already in my 2026-11-01 draft. I kept the result as a reference only. |
+| 2026-11-29 | Claude | I asked why GitHub rejected my brief. | Claude pointed out template placeholders and empty sections, and suggested hypothesis and falsification wording. | I kept the 15+ tomato bed hypothesis sentence and the falsification line. The actual error was a malformed path: I had pasted a URL into the filename. I moved the file to docs/briefs/. |
+| 2026-11-29 | Claude | I shared the case page and asked whether my hypothesis came from the assignment. | Claude confirmed the "15+" figure was its example, not the case's. It re-ran the model with the required hours-consumed costing: 10 tomato / 20 carrot / 30 mesclun, about $42,762. | I kept this as a check figure and left my hypothesis unchanged; this was due to my confusion about where I was in the project. |
+| 2026-11-29 | Claude | I used the course critique prompt on my brief. | Claude listed implicit assumptions (fixed prices, profit as the goal, labor costing), unsupported claims (the "3x" ratio, why 15), and three client questions. It found the hypothesis only partly falsifiable: a 13–14-bed gap and no carrot or mesclun prediction. | I reject that and kept my prediction. |
+| 2026-11-29 | Claude | I asked Claude to check my brief against the Stage 1 checklist. | It said the brief needed a full three-crop mix, a closed falsification gap, and a clearer statement of the decision. | I took a week's break and came back and added the three-crop mix. Kept getting lost and doing circles in the assignment. |
+| 2026-12-12 | ChatGPT | I asked ChatGPT to help me understand the assignment requirements, organize the three stages, and identify the economic decision. | A breakdown of the deliverables, constraints, and modeling objectives. | I developed my initial hypothesis of 20 tomato beds, 14 carrot beds, and 30 mesclun beds. I established conditions under which the optimized results would disprove my hypothesis. |
+| 2026-12-13 | ChatGPT | I asked ChatGPT to guide me through developing the economic model specification, including inputs, labor availability, diminishing returns, fertilizer expenses, revenue, and profitability calculations. | Modeling questions, variable definitions, formula guidance, and specification feedback. | I developed the model requirements, integer planting constraints, individual crop caps, shared labor constraints, and acceptance criteria using the published check figures. |
+| 2026-12-13 to 2026-12-14 | Claude | I asked Claude to generate an Excel workbook based on my completed model specification. | An Excel workbook containing input variables, crop cost structures, labor calculations, marginal cost schedules, optimization, and validation results. | The completed model produced an optimized planting mix of 10 tomato beds, 20 carrot beds, and 30 mesclun beds, with a seasonal net profit of $42,761.66. The workbook and specification were committed to the repository. |
+| 2026-12-13 | Claude | I wrote capabilities/marginal-analysis/spec.md and asked Claude and ChatGPT to check it for gaps without filling them. | Claude restored the template header and source lines, then flagged four gaps: a name used for two different labor-cost formulas, no stated rule for "P ≈ MC", no threshold for "infeasible", and the tomato MC dip only being noted. Claude checked the spec's logic against the targets: 10/20/30 beds and $42,761.66, with mesclun P ≈ MC at bed 7, inside my tolerance. | I committed the first draft, then fixed the gaps in a second commit. I changed it. |
+| 2026-12-13 | Claude | I asked Claude to build model.xlsx from my committed spec. | It produced a workbook with 1,206 formulas and a Validation sheet showing PASS. It walked me through Solver setup. | I ran Solver from 0/0/0 and from 20/0/0, and both reached 10 tomato / 20 carrot / 30 mesclun at $42,761.66. I recorded both runs on the Validation sheet and kept the Solver solution. |
+| 2026-12-13 | Claude | I asked Claude to check my finished workbook and repo. | It noted that my section F value matched its own number exactly. It also flagged the workbook filename, the missing README.md and the status value. | I re-read the Farm Profit Lab myself: $8,800 − $1,139 ≈ $7,661 for tomato bed 5. I fixed all three and set status: audited. |
+| 2026-12-14 | ChatGPT | I asked ChatGPT to clarify farmer salary treatment, temporary labor expenses, fixed-cost allocation, labor utilization, and validation requirements. | Feedback on economic assumptions, formulas, and acceptance criteria. | The specification was clarified to charge only consumed field labor hours. Fixed costs were deducted at the farm level and separately applied when evaluating standalone crop profitability. The model was audited before proceeding to Stage 3. |
+| 2026-12-14 | ChatGPT | I asked ChatGPT to guide me through economic analysis using questions and specific workbook cell references. | A structured workflow covering optimal planting quantities, binding constraints, shadow-price testing, marginal cost curves, standalone profitability, and hypothesis evaluation. | I supplied the economic explanations and workbook results. I independently prepared and committed my economic analysis and decision memo before requesting structural feedback. |
+| 2026-12-15 | ChatGPT | I asked ChatGPT to guide me through eleven revisions to my independently written economic analysis and decision memo. | Structural feedback, numerical correction tables, workbook references, economic terminology guidance, and formatting instructions. | I revised and committed both documents and confirmed figure rendering and page limits. |
+| 2026-12-15 | ChatGPT | I asked ChatGPT to consolidate substantive AI sessions from all three project stages into a single prompt log. | A retrospective dated summary of the project sessions. | The revised log incorporated modeling ambiguities, numerical corrections, economic interpretation errors, formatting issues, and limitations in AI progress tracking. I verified all inputs and outputs and corrected the prompt file. |
 
-| 2026-12-11 | Claude (web) | Review my Ripple paper against the professor's feedback and the rubric; fix it, build the figures, restore my wording, format it for PDF, organize the repository | Four-page formatted paper with title page, two figures, Appendix A (inputs and sources) and references. About 35% of the final body is word for word from my earlier draft; Claude wrote the rest, including the break-even formula, sensitivity table, elasticity point, fee scenarios and stopping triggers | |
-
-## Errors caught
-- 2026-11-09 — solved using whole-worker costing; the case says Stage 2
-  checks use hours-consumed costing. Re-run gave a different mix.
-- 2026-11-29 — told me to save the brief in `perfect-competition/`; the
-  stage page requires `docs/briefs/`.
-- 2026-12-11 — Claude first said break-even volume growth could fall to
-  10–15% if fixed costs shrank; with a 25% margin drop the floor is 33.3%.
-  Caught by rechecking the arithmetic.
-- 2026-12-11 — my 27.3% "optimistic" break-even figure did not fit a 25%
-  margin drop. Replaced with the 33.3% floor. Caught by rebuilding the model.
-- 2026-12-11 — my draft overstated the SEC v. Ripple outcome (the 2023 ruling
-  was split; in 2025 the appeals were dismissed and the judgment stayed). Caught
-  by checking the court order and the SEC release.
-- 2026-12-11 — the 7.2% fee was labeled as World Bank data; the World Bank
-  reports a national corridor, not Hawaiʻi. Relabeled as my estimate.
-- 2026-12-13 - asked Claude to restore the template header and source lines; Claude added them
-- 2026-12-13 - asked Claude to restore the template header and source lines; Claude added them
- - 2026-12-13 -created workbook using Claude and spec.md
-- 2026-12-13 Had Claude verify my workbook functionality and audit completion
- - 2026-12-13 ChatGPT and Claude check spec for gaps, checked its logic against the targets, and built the workbook
+# Errors caught
+- 2026-11-09 — Claude used whole-worker costing; the case specifies hours-consumed costing for Stage 2. The re-run changed the mix.
+- 2026-11-29 — Claude told me to save the brief in perfect-competition/; the stage page requires docs/briefs/.
+- 2026-12-12 — My initial hypothesis emphasized revenue per bed without fully accounting for compounding labor costs associated with diminishing returns.
+- 2026-12-13 — The specification contained ambiguities concerning farmer salary treatment, fixed-cost allocation, labor utilization, and marginal cost schedules. The initial full-salary treatment required clarification against the assignment requirements.
+- 2026-12-13 to 2026-12-14 — The workbook required auditing against the specification and published acceptance criteria.
+- 2026-12-14 — The full-salary treatment introduced a potential inconsistency with the assignment's consumed-hour labor methodology. Charging unused salary separately could overstate modeled costs.
+- 2026-12-14 — Corrections were required for marginal revenue terminology, crop-cap interpretation, labor-related marginal cost dips, and standalone profitability calculations. Binding worker-count constraints were distinguished from unused labor-hour capacity.
+- 2026-12-15 — Incorrect MC, AVC, ATC, and standalone net profit figures. Unsupported risk-reduction claims. Incorrect carrot production-limit explanations. Incorrect relative figure paths. Incomplete willingness-to-pay calculations. ChatGPT reported updating the working log without updating the file. ChatGPT underestimated session completion times.
+- 2026-12-15 — The initial consolidated log omitted errors and corrections encountered during the project. I requested that these discrepancies be incorporated directly into the corresponding session entries.
