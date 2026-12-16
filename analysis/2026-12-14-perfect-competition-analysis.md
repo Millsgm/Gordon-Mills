@@ -34,14 +34,9 @@ The model stops planting tomatoes at 10 beds because the benefit of planting mor
 
 Because of the 4 slack beds, the constraint has unused capacity; 60 of 64 beds were used for optimization. Adding additional unrestricted planting land wouldn't increase profit at the current optimum. The baseline net profit is $42,761.66. Reoptimizing the model after relaxed constraints shows that an additional carrot bed increases profit by $352.50, a mesclun bed by $246.48, and an additional temporary worker by $0. Due to the carrot cap, I'd only pay a max of $352.49.
 
-The temporary worker constraint is binding because the maximum number of workers is already being used, but adding another worker provides no additional profit because the carrot and mesclun bed caps still limit production. 1,202.78  labor hours were unused.
+The temporary worker constraint is binding because the maximum number of workers is already being used, but adding another worker provides no additional profit because the carrot and mesclun bed caps still limit production; 1,202.78 labor hours were unused.
 
-**Crop caps** 
-Carrot price (T25): $2094
-Carrot MC (S25): $1688.95
-Mesclun price (AF35): $2700
-Mesclun MC (AE35): $2420.10
-Economics isn't what's stopping further production of carrots and mesclun as they're still generating positive marginal profit at the crops cap, its the bed cap that the limiting factor.
+Economics isn't what's stopping further production of carrots and mesclun as they're still generating positive marginal profit at the crops' cap; it's the bed cap that the limiting factor.
 
 **Shadow-price testing** 
 Additional carrot bed: New profit $43,114.16, Mix 10/21/30, Profit increase $352.50
@@ -65,10 +60,10 @@ Looking at the three MC charts and the correlated diminishing-return rates of 10
 The hourly cost of additional labor dips at bed 6 because the farmer has exhausted his hours and must use temporary workers at a lower hourly cost. The hourly cost of additional labor dips at bed 6 for tomatoes, since the other crops transition at different quantities.
 
 Tomato Marginal Cost Against Price
-analysis/figures/Tomato Marginal Cost Against Price.png
+![Tomato Marginal Cost Against Price](figures/Tomato%20Marginal%20Cost%20Against%20Price.png)
 
 Carrot Marginal Cost Against Price
-analysis/figures/Carrot Marginal Cost Against Price.png
+![Carrot Marginal Cost Against Price](figures/Carrot%20Marginal%20Cost%20Against%20Price.png)
 
 ## 4. Standalone Crop Profitability
 ### Profitability Analysis
