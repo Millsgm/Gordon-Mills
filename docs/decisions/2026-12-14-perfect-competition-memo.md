@@ -8,7 +8,7 @@ This planting mix is expected to generate $42,761.66 in net profit for the seaso
 This planting mix provides the best economic outcome by balancing revenue against marginal costs and available resources. 
 Although tomatoes generate the highest revenue per bed, planting beyond 10 beds would result in marginal costs exceeding the additional revenue. 
 Carrots and mesclun are still generating positive marginal profit, but their production is limited by their respective bed caps. 
-Including all three crops helps cover variable costs, makes use of available resources, reduces risk, and increases overall profitability.
+Including all three crops helps cover variable costs, makes use of available resources, and increases overall profitability.
 
 ## Investment Judgment
 I would prioritize relaxing the carrot bed constraint, with a maximum willingness to pay of $352.49 for one additional bed. 
