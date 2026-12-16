@@ -16,7 +16,4 @@ This would increase expected profit to $43,114.16, compared to $43,008.14 from a
 would provide no additional profit under the current planting mix, making the carrot bed constraint the better economic decision.
 
 ## Conditions for Reconsideration
-I would reconsider the planting mix if crop prices, labor costs, or production constraints changed enough to affect marginal profitability.
-The diminishing-return rates of 10% for tomatoes, 2.5% for carrots, and 1.25% for mesclun show how production costs increase at different rates. 
-Labor costs also play an important role, particularly when the farmer exhausts his available hours and begins using temporary workers at a lower hourly rate.
-Any significant changes to these factors would require reevaluating the planting mix, focusing on optimizing labor costs and efficiency rather than simply maximizing production.
+I would reconsider the planting mix if changes in crop prices, labor costs, or diminishing-return rates affected marginal profitability. Changes to production constraints, particularly the carrot and mesclun bed caps, could also make a different planting mix more profitable. In a future decision, I would focus on optimizing labor costs for efficiency rather than simply maximizing crop production.
